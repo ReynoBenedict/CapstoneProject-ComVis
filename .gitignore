@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# YOLOv8 pretrained weights (download on demand)
+*.pt
+
+# Training runs (large files, not needed in repo)
+runs/
+
+# Prediction outputs
+prediction_outputs/
+
+# Dataset images and labels (large, managed separately)
+dataset4/train/images/
+dataset4/valid/images/
+dataset4/test/images/
+dataset4/train/labels/
+dataset4/valid/labels/
+dataset4/test/labels/
+
+# Dataset cache and Roboflow metadata
+dataset4/*.cache
+dataset4/**/*.cache
+dataset4/README.roboflow.txt
+
+# Logs and CSV outputs
+*.log
+*.csv
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
